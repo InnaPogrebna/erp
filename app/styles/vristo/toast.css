@@ -1,0 +1,70 @@
+.Toastify .Toastify__toast-body .Toastify__toast-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    margin-right: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Toastify .Toastify__toast--success .Toastify__toast-body .Toastify__toast-icon {
+    background: linear-gradient(to bottom right, #32bb71, #2a9d8f);
+}
+
+.Toastify .Toastify__toast--error .Toastify__toast-body .Toastify__toast-icon {
+    background: linear-gradient(to bottom right, #cb4848, #ff5182);
+}
+
+.Toastify .Toastify__toast--info .Toastify__toast-body .Toastify__toast-icon {
+    background: linear-gradient(to top left, #32bba4, #2a849d);
+    transform: rotate(180deg);
+}
+
+.Toastify .Toastify__toast {
+    position: relative;
+    min-height: 70px;
+    border-radius: 16px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: double 1px transparent;
+    /*background-image: linear-gradient(rgba(85, 109, 96, 1), rgba(85, 109, 96, 1)), linear-gradient(to bottom, #32BB71, #2A9D8F);*/
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+}
+
+.Toastify .Toastify__toast.Toastify__toast--success {
+    background-image: linear-gradient(#556d60, #556d60), linear-gradient(to right, #32bb71, #2a9d8f);
+}
+
+.Toastify .Toastify__toast.Toastify__toast--error {
+    background-image: linear-gradient(#6d5555, #6d5555), linear-gradient(to right, #cb4848, #ff5182);
+}
+
+.Toastify .Toastify__toast.Toastify__toast--info {
+    background-image: linear-gradient(#556c6d, #556c6d), linear-gradient(to right, #9dc0ee, #9dc0ee);
+}
+
+.Toastify .Toastify__toast-container {
+    width: auto;
+    max-width: 380px;
+    min-width: 300px;
+}
+
+.Toastify div[data-testid='toast-content'] {
+    word-break: break-word;
+}
+
+.Toastify .Toastify__toast-body {
+    @apply text-sm text-text-primary w-full;
+}
+
+.Toastify .Toastify__close-button {
+    @apply w-4 h-4 text-secondary-text mr-1.5 mt-1.5 ml-2.5;
+}
+
+.Toastify__close-button > svg {
+    @apply w-4 h-4 fill-secondary-text;
+}

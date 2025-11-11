@@ -1,0 +1,29 @@
+:root {
+    --p-organizationchart-gutter: 0.75rem;
+    --p-organizationchart-transition-duration: var(--p-transition-duration);
+    --p-organizationchart-node-background: #1c1c1c !important;
+    --p-organizationchart-node-hover-background: var(--p-content-hover-background);
+    --p-organizationchart-node-selected-background: var(--p-highlight-background);
+    --p-organizationchart-node-border-color: transparent !important;
+    --p-organizationchart-node-color: var(--p-content-color);
+    --p-organizationchart-node-selected-color: var(--p-highlight-color);
+    --p-organizationchart-node-hover-color: var(--p-content-hover-color);
+    --p-organizationchart-node-padding: 1rem !important;
+    --p-organizationchart-node-toggleable-padding: 0.75rem 1rem 1.25rem 1rem;
+    --p-organizationchart-node-border-radius: 16px !important;
+    --p-organizationchart-node-toggle-button-background: var(--p-content-background);
+    --p-organizationchart-node-toggle-button-hover-background: var(--p-content-hover-background);
+    --p-organizationchart-node-toggle-button-border-color: var(--p-content-border-color);
+    --p-organizationchart-node-toggle-button-color: var(--p-text-muted-color);
+    --p-organizationchart-node-toggle-button-hover-color: var(--p-text-color);
+    --p-organizationchart-node-toggle-button-size: 1.5rem;
+    --p-organizationchart-node-toggle-button-border-radius: 50%;
+    --p-organizationchart-node-toggle-button-focus-ring-width: var(--p-focus-ring-width);
+    --p-organizationchart-node-toggle-button-focus-ring-style: var(--p-focus-ring-style);
+    --p-organizationchart-node-toggle-button-focus-ring-color: var(--p-focus-ring-color);
+    --p-organizationchart-node-toggle-button-focus-ring-offset: var(--p-focus-ring-offset);
+    --p-organizationchart-node-toggle-button-focus-ring-shadow: var(--p-focus-ring-shadow);
+    --p-organizationchart-connector-color: var(--p-content-border-color);
+    --p-organizationchart-connector-border-radius: var(--p-content-border-radius);
+    --p-organizationchart-connector-height: 24px;
+}

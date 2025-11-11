@@ -1,0 +1,96 @@
+.v-field__input {
+    font-size: 13px !important;
+}
+
+.custom-card-text .v-card-text {
+    padding-bottom: 0 !important;
+}
+
+/* v-table */
+.v-table .v-data-table-footer__items-per-page .v-input .v-input__control .v-field {
+    height: 27px !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.v-table .v-pagination__list {
+    margin-bottom: 0 !important;
+}
+
+.sticky-table-actions .v-data-table__thead tr th:last-child {
+    background: rgb(var(--v-theme-surface));
+    position: sticky !important;
+    right: 0;
+    z-index: 2;
+}
+
+.v-table .v-divider {
+    margin: 0 !important;
+}
+
+/*.v-table .v-table__wrapper > table > tbody > tr:not(:last-child) > td, .v-table .v-table__wrapper > table > tbody > tr:not(:last-child) > th {*/
+/*    border-bottom: none !important;*/
+/*}*/
+
+/*.v-data-table__tr {*/
+/*    position: relative;*/
+/*}*/
+
+/*.v-data-table__tr::after {*/
+/*    content: '';*/
+/*    width: 100%;*/
+/*    height: 1px;*/
+/*    background-color: rgba(255, 255, 255, 0.12);*/
+/*    position: absolute;*/
+/*    bottom: 0;*/
+/*    left: 0;*/
+/*    z-index: 1;*/
+/*}*/
+
+/*.sticky-table-actions .v-data-table__tbody .v-data-table__tr td {*/
+/*    border-bottom: none !important;*/
+/*}*/
+
+.sticky-table-actions .v-data-table__tbody .v-data-table__tr td:last-child {
+    background: rgb(var(--v-theme-surface));
+    position: sticky !important;
+    right: 0;
+    top: 0;
+    z-index: 1;
+    box-shadow: inset 0 -1px 0 rgba(var(--v-border-color), var(--v-border-opacity));
+    border-bottom: none !important;
+}
+
+.sticky-table-actions .v-data-table__tbody .v-data-table__tr:last-child td:last-child {
+    box-shadow: none;
+    border-bottom: initial !important;
+}
+
+/**/
+
+.error-row {
+    background-color: rgba(248, 40, 90, 0.35) !important;
+}
+
+.success-row {
+    background-color: rgba(23, 198, 83, 0.35) !important;
+}
+
+.warning-row {
+    background-color: rgba(246, 192, 0, 0.35) !important;
+}
+
+/* v-menu max content */
+.u-menu-max-content .v-overlay__content {
+    max-width: max-content !important;
+    min-width: max-content !important;
+}
+
+.fixed-right {
+    position: sticky;
+    right: -1px;
+    background-color: var(--bs-body-bg);
+    z-index: 1;
+    border-left: thin solid rgba(var(--v-border-color), var(--v-border-opacity));
+    text-align: center !important;
+}

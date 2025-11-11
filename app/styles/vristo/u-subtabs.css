@@ -1,0 +1,12 @@
+.u-subtabs.v-tabs.v-tabs--horizontal .v-btn__content {
+    @apply normal-case;
+}
+
+.u-subtabs.v-tabs.v-tabs--horizontal .v-btn:not(.v-tab--selected) {
+    @apply text-secondary-text;
+}
+
+.u-subtabs.v-tabs.v-tabs--horizontal .v-slide-group__prev > i,
+.u-subtabs.v-tabs.v-tabs--horizontal .v-slide-group__next > i {
+    @apply text-secondary-text;
+}

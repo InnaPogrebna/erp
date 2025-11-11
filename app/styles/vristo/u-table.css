@@ -1,0 +1,48 @@
+.u-table .v-table__wrapper::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.u-table .v-table__wrapper::-webkit-scrollbar-thumb {
+    @apply bg-tertiary rounded-xl;
+}
+
+.u-table .v-table__wrapper::-webkit-scrollbar-track {
+    padding-right: 8px;
+    @apply bg-[#9F9F9F1A];
+}
+
+.u-table .v-table__wrapper::-webkit-scrollbar-corner {
+    background: rgb(37 37 37) !important;
+}
+
+.u-table .v-table__wrapper {
+    @apply rounded-t-xl;
+}
+
+table thead tr th.v-data-table__th {
+    @apply uppercase text-nowrap;
+}
+
+table tbody tr:nth-child(2n + 2) td.v-data-table-column--fixed {
+    @apply !bg-[#292929];
+}
+table tbody tr:nth-child(2n + 1) td.v-data-table-column--fixed {
+    @apply !bg-box-primary;
+}
+
+.v-virtual-table tbody tr:nth-child(2n + 1) {
+    @apply bg-[#9F9F9F1A];
+}
+
+.v-virtual-table tbody tr:nth-child(2n + 2) {
+    @apply bg-box-primary;
+}
+
+.v-table.v-table--fixed-header > .v-table__wrapper > table > thead > tr > th {
+    @apply !bg-[#363636] shadow-none;
+}
+
+.v-list[data-testid='filterable-header-list'] {
+    @apply !bg-box-primary;
+}

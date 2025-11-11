@@ -1,0 +1,337 @@
+/* ======================
+   Основні стилі для Input та Textarea
+   ====================== */
+.u-input .v-input__control .v-field,
+.u-textarea .v-input__control .v-field,
+.v-file-input .v-input__control .v-field {
+    @apply bg-primary-input rounded-lg;
+}
+
+.u-input:not(.u-select) .v-input__control .v-field,
+.u-textarea .v-input__control .v-field,
+.v-file-input .v-input__control .v-field {
+    display: flex;
+}
+
+.v-textarea .v-field__input {
+    mask-image: initial;
+}
+
+/* ======================
+   Стилі для Border
+   ====================== */
+.u-input .v-input__control .v-field .v-field__outline > *,
+.u-input .v-input__control .v-field .v-field__outline > *:before,
+.u-input .v-input__control .v-field .v-field__outline > *:after {
+    @apply border-0;
+}
+
+.v-file-input .v-input__control .v-field .v-field__outline > *,
+.v-file-input .v-input__control .v-field .v-field__outline > *:before,
+.v-file-input .v-input__control .v-field .v-field__outline > *:after {
+    @apply border-0;
+}
+
+/*.u-input .v-input__control .v-field.v-field--active.v-field--focused .v-field__outline > * {*/
+/*    @apply border;*/
+/*}*/
+
+/*.u-input .v-input__control .v-field.v-field--active .v-field__outline > .v-field__outline__end {*/
+/*    @apply border-l-0;*/
+/*}*/
+
+/*.u-input .v-input__control .v-field.v-field--active .v-field__outline > .v-field__outline__start {*/
+/*    @apply border-r-0;*/
+/*}*/
+
+/*.u-input .v-input__control .v-field.v-field--active .v-field__outline > *:before,*/
+/*.u-input .v-input__control .v-field.v-field--active .v-field__outline > .v-field__outline__notch,*/
+/*.u-input .v-input__control .v-field.v-field--active .v-field__outline > *:after {*/
+/*    @apply border-r-0 border-l-0;*/
+/*}*/
+
+.v-field--active.v-field--focused .v-field__outline {
+    @apply border border-primary text-primary;
+}
+
+.v-field--active.v-field--focused.v-field--error .v-field__outline {
+    @apply border border-danger text-danger;
+}
+
+.v-field--active .v-field__outline .v-field__outline__notch .v-label.v-field-label.v-field-label--floating {
+    @apply text-secondary-text text-sm;
+}
+
+.v-field--active.v-field--focused
+    .v-field__outline
+    .v-field__outline__notch
+    .v-label.v-field-label.v-field-label--floating {
+    @apply text-primary text-sm;
+}
+
+.v-field--active.v-field--focused.v-field--error
+    .v-field__outline
+    .v-field__outline__notch
+    .v-label.v-field-label.v-field-label--floating,
+.v-field--error:not(.v-field--disabled) .v-field__clearable > .v-icon,
+.v-input--error:not(.v-input--disabled) .v-input__details .v-messages {
+    @apply text-danger h-full;
+}
+.v-input__details {
+    @apply mt-1 h-max !min-h-0;
+}
+
+.v-text-field .v-input__details {
+    padding-inline: 0px !important;
+}
+
+.v-input :deep(.v-input__control) {
+    @apply h-[36px] text-sm;
+}
+
+.v-input :deep(.v-messages) {
+    @apply !min-h-0;
+}
+
+/* ======================
+   Стилі для Textarea
+   ====================== */
+.u-textarea.no-resize textarea {
+    resize: none;
+    min-height: fit-content;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        transparent calc(var(--v-field-padding-top, 0) + var(--v-input-padding-top, 0) - 16px),
+        black calc(var(--v-field-padding-top, 0) + var(--v-input-padding-top, 0) + 4px)
+    );
+    mask-image: linear-gradient(
+        to bottom,
+        transparent,
+        transparent calc(var(--v-field-padding-top, 0) + var(--v-input-padding-top, 0) - 16px),
+        black calc(var(--v-field-padding-top, 0) + var(--v-input-padding-top, 0) + 4px)
+    );
+}
+
+.u-textarea .v-input__control .v-field .v-field__outline > *,
+.u-textarea .v-input__control .v-field .v-field__outline > *:before,
+.u-textarea .v-input__control .v-field .v-field__outline > *:after {
+    @apply border-0;
+}
+
+/* ======================
+   Висота для Input та Select
+   ====================== */
+.u-input:not(.u-autocomplete) .v-input__control .v-field,
+.u-input:not(.u-autocomplete) .v-input__control .v-field__field,
+.u-select:not(.u-autocomplete) .v-field__field {
+    @apply min-h-[36px] text-sm;
+}
+
+.u-input.v-textarea .v-input__control .v-field,
+.u-input.v-textarea .v-input__control .v-field__field {
+    @apply h-auto;
+}
+
+/* ======================
+   Стилі для Label
+   ====================== */
+.u-input .v-input__control .v-field .v-field__field .v-label.v-field-label,
+.u-textarea .v-input__control .v-field .v-field__field .v-label.v-field-label,
+.v-file-input .v-input__control .v-field .v-field__field .v-label.v-field-label {
+    @apply font-normal text-sm text-secondary-text;
+}
+
+.v-label.v-field-label.v-field-label--floating {
+    @apply text-sm font-normal text-primary px-1 opacity-100;
+}
+
+.v-label.v-field-label.v-field-label--floating {
+    @apply text-sm font-normal text-primary px-1;
+    background-color: var(--v-theme-surface) !important;
+}
+
+.v-field {
+    @apply bg-box-primary;
+}
+
+.v-label.v-field-label.v-field-label--floating::before {
+    content: none;
+}
+
+.v-label.v-field-label.v-field-label--floating {
+    top: -1px !important;
+    position: relative;
+    font-size: 13px;
+}
+
+.v-field--focused .v-label.v-field-label.v-field-label--floating::before,
+.v-field--error .v-label.v-field-label.v-field-label--floating::before {
+    content: '';
+    position: absolute;
+    top: 9px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 3px;
+    z-index: -1;
+    background-color: #2b2b2b !important;
+}
+
+.v-input--focused .v-field--error .v-label.v-field-label.v-field-label--floating {
+    top: 7px !important;
+    font-size: 14px !important;
+    height: min-content;
+}
+
+/* ======================
+   Стилі для Field Input
+   ====================== */
+.v-field__input,
+.v-field__input input {
+    @apply h-[36px] px-4 outline-none min-h-[36px] text-sm bg-transparent focus:border-0 focus:bg-transparent pt-[7px] pb-[7px];
+}
+
+/* ======================
+   Override for Autocomplete
+   ====================== */
+.u-autocomplete:not(.u-autocomplete-single) .v-field__input,
+.u-autocomplete:not(.u-autocomplete-single) .v-field__input input {
+    @apply h-[auto] text-sm;
+}
+
+.date-time-input .v-field__input:has(input) {
+    padding: 0;
+}
+
+.u-textarea .v-field__input,
+.u-textarea .v-field__input input {
+    @apply h-auto px-4 outline-none min-h-[36px] text-sm bg-transparent focus:border-0 focus:bg-transparent pt-[7px];
+}
+
+.u-input.v-autocomplete .v-field__input,
+.u-input.v-autocomplete .v-field__input input {
+    @apply pt-0 pb-0;
+}
+
+.u-input.date-time-input.v-field__input,
+.u-input.date-time-input .v-field__input input {
+    @apply pb-1;
+}
+
+.v-field__outline {
+    --v-field-border-opacity: 1;
+}
+
+/* ======================
+   Стилі для List та Autocomplete
+   ====================== */
+.v-list {
+    border-radius: 8px !important;
+}
+
+.u-input.v-autocomplete.v-autocomplete--multiple .v-input__control .v-field .v-field__field .v-field__input {
+    overflow-y: clip;
+}
+
+.u-input.v-autocomplete.v-autocomplete--multiple.v-autocomplete--selection-slot .v-field__field .v-field__input {
+    @apply !pt-[2px];
+}
+
+.u-input.u-input__date .v-field__field .v-field__input {
+    @apply !pt-1.5 !pl-0;
+}
+
+.u-input.u-input__date .v-field__field .v-field__input input {
+    @apply !pt-1.5 !pl-4;
+}
+
+/* .v-autocomplete__selection-text,
+.v-autocomplete__selection {
+    @apply h-[36px];
+} */
+
+.v-autocomplete:not(.u-autocomplete-single) .v-autocomplete__selection-text,
+.v-autocomplete__selection,
+.v-field__input input,
+.v-autocomplete__selection .v-chip.v-chip--density-default {
+    height: 25px;
+    min-height: 25px;
+}
+
+.v-list-item:hover > .v-list-item__overlay {
+    @apply opacity-10;
+}
+
+.v-list-item.v-list-item--active > .v-list-item__overlay {
+    @apply opacity-15;
+}
+
+.v-list-item--variant-plain:hover {
+    @apply bg-primary text-white;
+}
+
+/* ======================
+   Додаткові стилі
+   ====================== */
+.v-field__input,
+.v-field__input:focus,
+.v-field__input input:focus,
+.v-field__input input {
+    --tw-ring-color: none !important;
+    background-color: transparent !important;
+    --tw-ring-offset-color: transparent !important;
+    border-color: transparent !important;
+}
+.v-list-item .v-ripple__container {
+    @apply hidden;
+}
+
+.u-table__bottom .u-select .v-field__input {
+    padding: 6px 6px 8px 16px;
+    font-size: 14px;
+}
+
+.u-textarea .v-field__clearable {
+    @apply hidden;
+}
+
+.u-alert .v-alert {
+    padding: 8px !important;
+    margin-bottom: 8px !important;
+}
+
+.v-table .v-divider {
+    @apply m-0;
+}
+
+.v-table .v-table__wrapper > table > tbody > tr:not(:last-child) > td,
+.v-table .v-table__wrapper > table > tbody > tr:not(:last-child) > th {
+    border-bottom: none !important;
+}
+
+.v-select__selection {
+    @apply pt-[7px];
+}
+
+.u-select.u-input .v-select__selection {
+    @apply pt-[0px];
+}
+
+.v-field__append-inner .v-icon.notranslate.v-theme--dark.v-icon--size-default {
+    @apply text-secondary-icon hover:text-text-primary transition-all duration-300;
+}
+
+.v-list-item-title {
+    @apply text-sm;
+}
+
+.u-autocomplete .v-autocomplete__selection .v-chip.v-chip--density-default {
+    @apply h-[20px] min-h-[20px];
+    background-color: rgba(34, 197, 94, 0.1) !important;
+    border: 1px solid rgb(34, 197, 94) !important;
+    color: rgb(34, 197, 94) !important;
+    font-size: 12px !important;
+}

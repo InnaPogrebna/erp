@@ -1,0 +1,140 @@
+/* Global CKEditor 5 styling - Direct class approach for better reliability */
+
+/* Fix icon sizes globally */
+.ck-icon {
+    width: 20px !important;
+    height: 20px !important;
+    max-width: 20px !important;
+    max-height: 20px !important;
+}
+
+.ck-button__icon {
+    width: 20px !important;
+    height: 20px !important;
+}
+
+.ck-dropdown__arrow {
+    width: 8px !important;
+    height: 8px !important;
+}
+
+/* Toolbar styling */
+.ck.ck-toolbar {
+    background: #1b1c22 !important;
+    border: 1px solid hsl(300, 1%, 22%) !important;
+    border-radius: 4px !important;
+    min-height: 44px !important;
+    padding: 4px !important;
+}
+
+/* Button styling */
+.ck.ck-button {
+    background: #1b1c22 !important;
+    color: hsl(0, 0%, 98%) !important;
+    border: none !important;
+    border-radius: 4px !important;
+    padding: 6px !important;
+    min-width: 32px !important;
+    min-height: 32px !important;
+}
+
+.ck.ck-button:hover {
+    background: hsl(270, 1%, 22%) !important;
+}
+
+.ck.ck-button:active,
+.ck.ck-button.ck-on {
+    background: hsl(255, 3%, 18%) !important;
+    color: hsl(0, 0%, 98%) !important;
+}
+
+/* Action buttons (green) */
+.ck.ck-button-action,
+.ck.ck-button.ck-button-action {
+    background: hsl(168, 76%, 42%) !important;
+    color: hsl(0, 0%, 100%) !important;
+}
+
+.ck.ck-button-action:hover,
+.ck.ck-button.ck-button-action:hover {
+    background: hsl(168, 76%, 38%) !important;
+}
+
+.ck.ck-button-save,
+.ck.ck-button.ck-button-save {
+    background: hsl(120, 100%, 46%) !important;
+    color: hsl(0, 0%, 100%) !important;
+}
+
+.ck.ck-button-save:hover,
+.ck.ck-button.ck-button-save:hover {
+    background: hsl(120, 100%, 42%) !important;
+}
+
+/* Dropdown styling */
+.ck.ck-dropdown__panel {
+    background: #1b1c22 !important;
+    border: 1px solid hsl(255, 3%, 18%) !important;
+    border-radius: 4px !important;
+}
+
+.ck.ck-dropdown__button {
+    background: #1b1c22 !important;
+    color: hsl(0, 0%, 98%) !important;
+    padding: 6px 8px !important;
+}
+
+.ck.ck-dropdown__button:hover {
+    background: hsl(270, 1%, 22%) !important;
+}
+
+/* List items in dropdowns */
+.ck.ck-list__item {
+    background: #1b1c22 !important;
+    color: hsl(0, 0%, 98%) !important;
+}
+
+.ck.ck-list__item:hover {
+    background: hsl(270, 1%, 22%) !important;
+}
+
+.ck.ck-list__button {
+    background: transparent !important;
+    color: hsl(0, 0%, 98%) !important;
+}
+
+.ck.ck-list__button:hover {
+    background: hsl(270, 1%, 22%) !important;
+}
+
+/* Input fields */
+.ck.ck-input {
+    background: #1b1c22 !important;
+    border: 1px solid hsl(257, 3%, 43%) !important;
+    color: hsl(0, 0%, 98%) !important;
+    border-radius: 4px !important;
+}
+
+/* Tooltips */
+.ck.ck-tooltip {
+    background: hsl(252, 7%, 14%) !important;
+    color: hsl(0, 0%, 93%) !important;
+    border-radius: 4px !important;
+}
+
+/* Balloon panels */
+.ck.ck-balloon-panel {
+    background: #1b1c22 !important;
+    border: 1px solid hsl(300, 1%, 22%) !important;
+    border-radius: 4px !important;
+}
+
+/* Editor content area */
+.ck.ck-editor__editable {
+    color: hsl(0, 0%, 98%) !important;
+}
+
+.ck.ck-editor__editable:focus {
+    border-color: transparent !important;
+    box-shadow: none !important;
+}

@@ -1,0 +1,101 @@
+.mdi-checkbox-marked::before {
+    @apply text-primary;
+}
+
+.v-selection-control__input:hover::before {
+    @apply opacity-0;
+}
+
+.v-selection-control__input .v-ripple__container {
+    @apply opacity-0 hidden;
+}
+
+.radio_btn .v-label {
+    @apply font-normal text-sm mb-0 ml-2 text-secondary-text;
+}
+
+.radio_btn:hover .v-label {
+    @apply text-text-primary transition-all duration-200;
+}
+
+.radio_btn.v-selection-control--dirty .v-label {
+    @apply text-text-primary !border-transparent;
+}
+
+.v-checkbox-btn .v-label {
+    @apply font-normal text-sm mb-0 ml-2 text-secondary-text;
+}
+
+.u-input:hover .v-checkbox-btn .v-label {
+    @apply text-text-primary transition-all duration-200;
+}
+
+.u-input:hover .v-input__control .v-selection-control__wrapper .v-selection-control__input {
+    @apply transition-all duration-200;
+}
+
+.u-input .v-input__control .v-selection-control__wrapper .v-selection-control__input {
+    @apply !border !rounded border-secondary-border w-5 h-5 text-[10px];
+}
+
+.v-input__control .v-selection-control--dirty .v-selection-control__wrapper .v-selection-control__input {
+    @apply bg-primary !border-transparent rounded-[5px] w-fit h-fit;
+}
+
+.u-input .v-input__control .v-selection-control--dirty .v-label {
+    @apply text-text-primary !border-transparent;
+}
+
+.v-checkbox-btn .v-selection-control__wrapper .v-selection-control__input i {
+    @apply !border !rounded !border-secondary-border !w-5 h-5 min-w-5;
+}
+
+.v-selection-control.v-selection-control--density-default.v-checkbox-btn.v-selection-control--dirty
+    .v-selection-control__wrapper
+    .v-selection-control__input
+    i,
+.v-selection-control.v-checkbox-btn
+    .v-selection-control__wrapper
+    .v-selection-control__input:has(input[aria-checked='mixed'])
+    i {
+    @apply !border-transparent bg-primary;
+}
+
+.v-selection-control.v-checkbox-btn .v-selection-control__wrapper .v-selection-control__input i:before {
+    content: '';
+}
+.v-selection-control.v-checkbox-btn.v-selection-control--dirty
+    .v-selection-control__wrapper
+    .v-selection-control__input
+    i:before {
+    content: '\F012C';
+    @apply text-text-primary text-sm;
+}
+
+.v-selection-control.v-checkbox-btn
+    .v-selection-control__wrapper
+    .v-selection-control__input:has(input[aria-checked='mixed'])
+    i:before {
+    content: '\F0374';
+    @apply text-text-primary text-sm;
+}
+
+.v-selection-control.v-radio .v-selection-control__wrapper .v-selection-control__input i {
+    @apply text-xl;
+}
+
+/* .u-input .v-input__control .v-selection-control__wrapper .v-selection-control__input {
+    width: 24px !important;
+    height: 24px !important;
+    border: 2px solid #4b5563 !important;
+    border-radius: 8px !important;
+    cursor: pointer !important;
+    transition:
+        background-color 0.15s,
+        border-color 0.15s,
+        box-shadow 0.15s !important;
+} */
+
+.u-input .v-selection-control__wrapper .v-selection-control__input:hover {
+    border-color: #6b7280 !important;
+}

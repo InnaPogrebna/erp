@@ -1,0 +1,62 @@
+@use 'vuetify/settings' with (
+    //  Buttons start
+    $button-height: 29px,
+    //$button-colored-disabled:false,
+    $button-disabled-overlay: 0,
+    $button-disabled-opacity: 1,
+    $button-elevation: ('default': 2, 'hover': 3, 'active': 8),
+    $button-font-size: 12px,
+    //  Buttons end
+    //  Inputs start
+    //$field-color:rgb(var(--v-theme-primary)),
+    //$label-color:rgb(var(--v-theme-primary)),
+    //$field-control-solo-background:rgb(var(--v-theme-primary)),
+    //$field-control-solo-color:rgb(var(--v-theme-primary)),
+    //$field-control-solo-inverted-color:rgb(var(--v-theme-primary)),
+    //$field-control-solo-inverted-focused-color:rgb(var(--v-theme-primary)),
+    $field-border-width: 1px,
+    $field-focused-border-width: 1px,
+    $input-control-height: 32px,
+    $field-input-min-height: 36px,
+    $field-input-padding-top: 4px,
+    $field-input-padding-bottom: 4px,
+    $input-details-min-height: 16px,
+    $input-details-padding-above: 0px,
+    $file-input-details-padding-inline: 0px,
+    $input-font-size: 12px,
+    $field-font-size: 12px,
+    //  Inputs end
+    //  Dialogs start
+    $dialog-border-radius: 24px,
+    $card-background: theme('backgroundColor.box-primary.DEFAULT'),
+    //  Dialogs end
+    //  Tables start
+    $table-header-height: 46px,
+    $table-background: theme('backgroundColor.transparent'),
+    $list-background: theme('backgroundColor.box-primary.DEFAULT'),
+    $table-row-height: 36px,
+    $table-header-font-size: 12px,
+    $table-font-size: 12px,
+    //  Tables end
+    $slide-group-prev-basis: 30px,
+    $overlay-scrim-background: rgb(28, 28, 28),
+    $overlay-opacity: 0.15,
+    $autocomplete-chips-control-min-height: 20px,
+
+    $tooltip-background-color: theme('backgroundColor.box-primary.DEFAULT'),
+    //$input-control-height:10px,
+    //$field-control-height:10px,
+    //$field-input-min-height:10px,
+    //$field-control-underlined-height:10px,
+    //$field-chip-height:10px,
+    //$field-input-padding-top:0px,
+    //$field-input-padding-bottom:0px,
+    //$field-control-padding-top:0px,
+    //$field-control-padding-bottom:0px,
+    //$text-field-border-radius:60px,
+    //$field-border-radius:8px
+);
+
+:root {
+    --theme-overlay-multiplier: 0.5; // Замініть на бажане значення
+}
